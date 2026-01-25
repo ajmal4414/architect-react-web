@@ -1,0 +1,37 @@
+{
+  "files": {
+    "main.css": "/architect-react-web/static/css/main.396a5f44.css",
+    "main.js": "/architect-react-web/static/js/main.d8f8506c.js",
+    "static/js/453.e531efc5.chunk.js": "/architect-react-web/static/js/453.e531efc5.chunk.js",
+    "static/media/contact.png": "/architect-react-web/static/media/contact.ee77e8b96946578b4fca.png",
+    "static/media/project6.jpg": "/architect-react-web/static/media/project6.c85620a0919055d05573.jpg",
+    "static/media/aboutwelc.png": "/architect-react-web/static/media/aboutwelc.390e0f7fa74061e19e86.png",
+    "static/media/project5.jpg": "/architect-react-web/static/media/project5.583faaf406975b667262.jpg",
+    "static/media/welcome.png": "/architect-react-web/static/media/welcome.b723a548e3fce57f64c8.png",
+    "static/media/project3.jpg": "/architect-react-web/static/media/project3.6ebee1ad8e9683afff72.jpg",
+    "static/media/projectwel1.png": "/architect-react-web/static/media/projectwel1.b651f126380a63bbf47a.png",
+    "static/media/project4.jpg": "/architect-react-web/static/media/project4.a9f10f70fc60787daec2.jpg",
+    "static/media/videobg.jpg": "/architect-react-web/static/media/videobg.a9f10f70fc60787daec2.jpg",
+    "static/media/project2.jpg": "/architect-react-web/static/media/project2.9e11c4e7d9ef56c8db55.jpg",
+    "static/media/project1.jpg": "/architect-react-web/static/media/project1.276a8881019882ebf7db.jpg",
+    "static/media/logo.png": "/architect-react-web/static/media/logo.557f90c10df31cc4546e.png",
+    "static/media/review4.jpg": "/architect-react-web/static/media/review4.ed30713b0d0a4b3633fe.jpg",
+    "static/media/service4.svg": "/architect-react-web/static/media/service4.70b72dbbd39c7b167331c598f63c45fb.svg",
+    "static/media/service5.svg": "/architect-react-web/static/media/service5.21ca8cb8b11983d019495c033164c5ec.svg",
+    "static/media/review1.webp": "/architect-react-web/static/media/review1.b856f395f7322ac1e88c.webp",
+    "static/media/review3.webp": "/architect-react-web/static/media/review3.136e53f8c15f0989dbc6.webp",
+    "static/media/review2.webp": "/architect-react-web/static/media/review2.342995f8624f2ff9f5e1.webp",
+    "static/media/service1.svg": "/architect-react-web/static/media/service1.a193250aa97de6e2c2c72dd148ceadab.svg",
+    "static/media/service3.svg": "/architect-react-web/static/media/service3.83f4a80e50af5f20179d996e176afb5f.svg",
+    "static/media/service2.svg": "/architect-react-web/static/media/service2.c4e26d5e367abe4c17c0af8e66eee548.svg",
+    "static/media/service6.svg": "/architect-react-web/static/media/service6.9d5284f2f6802f86fc3ffed30fd7af6f.svg",
+    "index.html": "/architect-react-web/index.html",
+    "main.396a5f44.css.map": "/architect-react-web/static/css/main.396a5f44.css.map",
+    "main.d8f8506c.js.map": "/architect-react-web/static/js/main.d8f8506c.js.map",
+    "453.e531efc5.chunk.js.map": "/architect-react-web/static/js/453.e531efc5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.396a5f44.css",
+    "static/js/main.d8f8506c.js"
+  ]
+}
