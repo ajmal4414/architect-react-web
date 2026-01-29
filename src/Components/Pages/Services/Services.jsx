@@ -185,7 +185,8 @@ const Services = ()=>{
                                     <Typography sx={{color:"#313030", fontWeight:600, fontSize:"18px", mb:1}}>{item.title}</Typography>
                                     <Typography sx={{whiteSpace:"pre-line", fontSize:"14px", color:"#808080",
                                                     [theme.breakpoints.down("sm")]:{
-                                                        whiteSpace:"normal"
+                                                        whiteSpace:"normal",
+                                                       
                                                     }}}>{item.desc}</Typography>
                                     <Box sx={{mt:1, margin:theme.spacing(1,0,0,-1)}}><LearnMoreButton >learn more  <CustomArrowForwardIcon className="arrowIcon"/></LearnMoreButton>
                                   {/* <CustomArrowButton>

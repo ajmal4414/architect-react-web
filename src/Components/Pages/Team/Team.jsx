@@ -32,6 +32,7 @@ const Team = ()=>{
             flexDirection:"column",
             gap:theme.spacing(10),
             marginLeft:0,
+            width:"90vw"
         
             
         }
@@ -143,12 +144,17 @@ const Team = ()=>{
     ]
     
     return(
-        <Box sx={{backgroundColor:"#fff",
-                   padding:"40px" }}>
+        <Box sx={{
+                   backgroundColor:"#fff",
+                   padding:"40px",
+                   [theme.breakpoints.down("sm")]:{
+                    width:"100%"
+                   }
+                   
+                    }}>
             <Box sx={{margin:theme.spacing(14,4,2,6.5 ),
                         [theme.breakpoints.down("sm")]:{
                             display:"flex",
-                        
                             margin:theme.spacing(8,2,4,-8)
                         }
                     }}>
@@ -177,7 +183,7 @@ const Team = ()=>{
                 <Typography sx={{whiteSpace:"pre-line", mt:4.6, fontSize:"14px", color:"#808080",
                                   [theme.breakpoints.down("sm")]:{
                                     whiteSpace:"normal",
-                                    width:"95vw",
+                                    width:"93vw",
                                     mt:0
                                   }  }}>{desc}</Typography></Box>
             </Box>
@@ -193,7 +199,7 @@ const Team = ()=>{
                     <Typography sx={{whiteSpace:"pre-line", fontSize:"14px",my:2, color:"#808080",
                                         [theme.breakpoints.down("sm")]:{
                                             whiteSpace:"normal",
-                                            width:"95vw"
+                                            width:"93vw"
                                         }
                                     }}>{item.desc}</Typography>
                     <Box sx={{display:"flex", gap:theme.spacing()}}>

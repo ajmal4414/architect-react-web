@@ -6,8 +6,9 @@ import Footer from '../Components/Footer/Footer';
 import Services from '../Components/Pages/Services/Services';
 import Projects from '../Components/Pages/Projects/Projects';
 import About from '../Components/Pages/About/About';
-import Team from '../Components/Pages/Team/Team';
 import Contact from '../Components/Pages/Contact/Contact';
+import NotFound from '../Components/Pages/NotFound/NotFound';
+
 function LayoutRoutes (){
     return(
         <>
@@ -20,6 +21,7 @@ function LayoutRoutes (){
                 <Route path="/projects" element={<Projects/>}/>
                 <Route path="/about" element={<About/>}/>
                 <Route path="/contact" element={<Contact/>} />
+                <Route path="/*" element={<NotFound/>}/>
                 </Routes>
                 <Footer/>
             </Router>

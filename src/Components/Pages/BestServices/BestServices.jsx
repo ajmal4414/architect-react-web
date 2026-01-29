@@ -78,7 +78,7 @@ const BestServices =()=>{
                         fill:"#fff"
                     },
                     [theme.breakpoints.down("sm")]:{
-                        margin:theme.spacing(6,0,0,7.5),
+                        margin:theme.spacing(2,0,0,6.3),
                         marginRight:"32px"
                     }
                     }))
@@ -124,13 +124,19 @@ const BestServices =()=>{
                             <Box sx={{display:"flex", flexDirection:"column", 
                                         [theme.breakpoints.down("sm")]:{
 
-                                       marginLeft:theme.spacing(8) }
+                                       marginLeft:theme.spacing(7) }
                                         }}>
-                            <Typography sx={{fontSize:"17px", fontWeight:600, fontFamily:"sans-serif",}}>{item.title}</Typography>
+                            <Typography sx={{fontSize:"16px", fontWeight:600, fontFamily:"sans-serif",
+                                                [theme.breakpoints.down("sm")]:{
+
+                                                }
+
+                                                }}>{item.title}</Typography>
                             <Typography sx={{whiteSpace:"pre-line", fontSize:"14px",color:"#666",mt:1,
                                                 [theme.breakpoints.down("sm")]:{
                                                     whiteSpace:"normal",
-                                                    width:"80vw"
+                                                    width:"76vw"
+                                                    
                                                 }
                                                 }}>{item.desc}</Typography>
                            
