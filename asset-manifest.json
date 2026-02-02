@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/architect-react-web/static/css/main.396a5f44.css",
-    "main.js": "/architect-react-web/static/js/main.87b1b398.js",
+    "main.js": "/architect-react-web/static/js/main.613d4baa.js",
     "static/js/453.e531efc5.chunk.js": "/architect-react-web/static/js/453.e531efc5.chunk.js",
     "static/media/contact.png": "/architect-react-web/static/media/contact.ee77e8b96946578b4fca.png",
     "static/media/project6.jpg": "/architect-react-web/static/media/project6.c85620a0919055d05573.jpg",
@@ -27,11 +27,11 @@
     "static/media/service6.svg": "/architect-react-web/static/media/service6.9d5284f2f6802f86fc3ffed30fd7af6f.svg",
     "index.html": "/architect-react-web/index.html",
     "main.396a5f44.css.map": "/architect-react-web/static/css/main.396a5f44.css.map",
-    "main.87b1b398.js.map": "/architect-react-web/static/js/main.87b1b398.js.map",
+    "main.613d4baa.js.map": "/architect-react-web/static/js/main.613d4baa.js.map",
     "453.e531efc5.chunk.js.map": "/architect-react-web/static/js/453.e531efc5.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.396a5f44.css",
-    "static/js/main.87b1b398.js"
+    "static/js/main.613d4baa.js"
   ]
 }
