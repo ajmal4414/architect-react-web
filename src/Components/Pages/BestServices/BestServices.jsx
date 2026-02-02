@@ -88,7 +88,9 @@ const BestServices =()=>{
                 }))
 
     return(
-          <Box sx={{padding:"40px", backgroundColor:"#fff"}}>
+          <Box sx={{padding:"40px", 
+        //   backgroundColor:"#fff"
+          }}>
                     <ServiceContentBox sx={{}}>
                         <Box sx={{mt:7.7}}>
                             <Typography sx={{whiteSpace:"pre-line", fontSize:"42px", textTransform:"uppercase", fontFamily:"sans-serif", fontWeight:700, color:"#313030", lineHeight:1.2,mb:3,
