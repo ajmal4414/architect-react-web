@@ -9,10 +9,15 @@ import workImg4 from '../../../assets/project4.jpg';
 import workImg5 from '../../../assets/project5.jpg';
 import workImg6 from '../../../assets/project6.jpg';
 import Grid from '@mui/material/Grid';
+
 const Work = ()=>{
 
-    const theme = useTheme()
 
+
+    const theme = useTheme()
+    
+   
+    
     const content = [`Selected \n work from \n 2015`]
 
     const sub_content = [`Far far away, behind the word mountains, far from the \n countries Vokalia and Consonantia, there live the blind \n texts. Separated they live in Bookmarksgrove right at the \n coast of the Semantics, a large language ocean.`]
@@ -172,7 +177,7 @@ const Work = ()=>{
                                 textTransform:"uppercase", fontWeight:700, lineHeight:"1.2",
                                 [theme.breakpoints.down("sm")]:{
                                     whiteSpace:"normal",
-                                    fontSize:"36px"
+                                    fontSize:"40px"
                                    
                                 },
                                 }}>{content}</Typography>
