@@ -145,10 +145,11 @@ const Team = ()=>{
     
     return(
         <Box sx={{
-                   backgroundColor:"#fff",
+                   backgroundColor:"",
                    padding:"40px",
                    [theme.breakpoints.down("sm")]:{
-                    width:"100%"
+                    width:"100%",
+               
                    }
                    
                     }}>
